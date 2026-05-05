@@ -1,0 +1,23 @@
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated outputs (可选)
+output/
+
+# Local private configs (如你不想提交真实配置)
+# config/app.properties
+# config/app-sqlite.properties
+config/sql1.sql
+config/sql2.sql
+config/sql3.sql
+
+target/
